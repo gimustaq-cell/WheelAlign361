@@ -1,0 +1,8 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs/WheelCare/CopilotIndices/17.14.1733.12456
+/src/WheelCare.Api/obj
+/.vs/WheelCare/FileContentIndex/52259fb6-b60f-442e-aab5-b64ace36eda0.vsidx
+/src/WheelCare.Api/Properties/launchSettings.json
