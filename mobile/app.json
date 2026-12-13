@@ -1,0 +1,3 @@
+{
+  "expo": { "name": "WheelCare", "slug": "wheelcare", "version": "1.0.0", "orientation": "portrait", "userInterfaceStyle": "light", "splash": { "backgroundColor": "#0b1220" }, "android": { "package": "com.wheelcare.app" }, "ios": { "bundleIdentifier": "com.wheelcare.app" } }
+}
